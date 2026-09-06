@@ -6,9 +6,7 @@
     <meta name="description" content="Sa Wang is an Associate Professor at ICT, Chinese Academy of Sciences, working on operating systems, distributed systems and cloud computing.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -20,9 +18,9 @@
       <div>
         <p class="eyebrow">Systems · Architecture · Cloud</p>
         <h1>Sa Wang <span>王卅</span></h1>
-        <p class="hero-lead">Associate Professor at the Institute of Computing Technology, Chinese Academy of Sciences.</p>
+        <p class="hero-lead"><span class="position">Associate Professor</span><span class="affiliation">Institute of Computing Technology<br>Chinese Academy of Sciences</span></p>
         <div class="hero-actions">
-          <a class="button" href="mailto:wangsa@ict.ac.cn">Get in touch</a>
+          <a class="button" href="mailto:wangsa@ict.ac.cn">wangsa@ict.ac.cn</a>
           <a class="button secondary" href="#publications">View selected publications</a>
         </div>
       </div>
@@ -54,151 +52,232 @@
         <section class="content-section" id="publications">
             <h2 class="section-label">Selected Publications</h2>
             <div class="section-body">
-            <div class="publication-group"><h3 class="group-title">Conference papers</h3>
-            <ol>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Jincheng Liu, Zhicheng Yao, Yunlong Xie, Junyue Wang, Xiao Chen, Fangyuan Song, Zechen Yang, Kan Shi, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <span class="paper-title">Towards Leveraging the Software Ecosystem to Facilitate Hardware Verification.</span><br>
-               <i>To appear in ASP-DAC</i>, 2027.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Xiao Li, Xiao Shi, Cheng Zhang, <u>Sa Wang</u>, Zhining Zhang, Xiaofang Zhao</b>.<br>
-                <span class="paper-title">SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference.</span><br>
-               <i>To appear in EMNLP</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Hanlin Du, Zhiyuan Yan, Yungang Bao, <u>Sa Wang</u></b>.<br>
-                <a href="./index.html">LiveResize: Runtime Dynamic GPU Reallocation for LLM Post-Training.</a><br>
-               <i>To appear in APSys</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yinan Xu, Dan Tang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao</b>.<br>
-                <a href="https://sooner.github.io/">HOLA: A Hostless Co-Simulation Architecture for  Hardware-Accelerated CPU Verification.</a> <br>
-               <i>To appear in Micro</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yunlong Xie, Zhicheng Yao, Fangyuan Song, Jincheng Liu, Junyue Wang, Haojin Tang, Lu Chen, Yinan Xu, Ziqing Zhang, Ziyuan Gao, Duan Yu, Hongtao Zhou, Jiayi Rao, Junyu Yue, Xiaolong Li, Yunqi Lu, Zechen Yang, Hang Zhu, Shan Liu, Xu An, Qi Ge, Jiuyue Ma, Jianyi Meng, Kan Shi, Dan Tang, Tianyi Liu, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <a href="https://ieeexplore.ieee.org/abstract/document/11617851">Democratizing and Accelerating Hardware Verification with Software-Native Optimization.</a> <br>
-               <i>ISCA</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Juncheng Huo, Yunfan Gao, Xinxin Liu, <u>Sa Wang</u>, Yungang Bao, Xitong Gao，Kan Shi</b>.<br>
-                <a href="https://arxiv.org/html/2512.13686v3">Lyra: A Hardware-Accelerated RISC-V Verification Framework with Generative Model-Based Processor Fuzzing.</a> <br>
-               <i>DAC</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Kefan Liu, Ke Liu, Xu Zhang, Hui Yuan, Xiaolong Zheng, Ning Liu, <u>Sa Wang</u>, Guanghui Zhang, Yungang Bao, Mingyu Chen, Chenxi Wang</b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3767295.3803575">RaidenSwap: A Multi-Swap Remote System for Multi-core Applications.</a> <br>
-               <i>EuroSys</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Zifei Zhang, Yinan Xu, <u>Sa Wang</u>, Dan Tang, Yungang Bao</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/11408626">TraceRTL: Agile Performance Evaluation for Microarchitecture Exploration.</a> <br>
-               <i>HPCA</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yang Zhong, Haoran Wu, Xueqi Li, <u>Sa Wang</u>, David Boland, Yungang Bao, Kan Shi</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/11408489">TurboFuzz: FPGA Accelerated Hardware Fuzzing for Processor Agile Verification.</a> <br>
-               <i>HPCA</i>, 2026.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Zihao Chang, Jiaqi Zhu, Haifeng Sun, Yunlong Xie, Kan Shi, Ninghui Sun, Yungang Bao, <u>Sa Wang</u></b>.<br>
-                <a href="https://www.usenix.org/conference/atc25/presentation/chang">Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds.</a> <br>
-               <i>Usenix ATC</i>, 2025.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Ziwei Huang, Mengyao Xie, Shibo Tang, Zihao Chang, Zhicheng Yao, Yungang Bao, <u>Sa Wang</u></b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3698038.3698508">INS: Identifying and Mitigating Performance Interference in Clouds via Interference-Sensitive Paths.</a> <br>
-               <i>SoCC</i>, 2024.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Zihao Chang, Jihan Lin, Haifeng Sun, Runkuan Li, Ying Wang, Bin Hu, Xiaofang Zhao, Dejun Jiang, Ninghui Sun, <u>Sa Wang</u></b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3678015.3680476">Chaos: Function Granularity Runtime Address Layout Space Randomization for Kernel Module.</a> <br>
-               <i>APSys</i>, 2024.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li data-year="2024"><b>Cunchen Hu, Heyang Huang, Junhao Hu, Jiang Xu, Xusheng Chen, Tao Xie, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan</b>.<br>
-                <a href="https://arxiv.org/abs/2406.17565">MemServe: Context Caching for Disaggregated LLM Serving with Elastic Memory Pool.</a> <br>
-               <i>arxiv preprint arXiv:2406.17565</i><br></span>
-              <span style="font-size:16px;font-family:helvetica"><li data-year="2024"><b>Cunchen Hu, Heyang Huang, Liangliang Xu, Xusheng Chen, Jiang Xu, Shuang Chen, Hao Feng, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan</b>.<br>
-                <a href="https://arxiv.org/abs/2401.11181">Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads.</a> <br>
-               <i>arxiv preprint arXiv:2401.11181</i><br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yinan Xu, <u>Sa Wang</u>, Dan Tang, Ninghui Sun, Yungang Bao</b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3649329.3655911">PathFuzz: Broadening Fuzzing Horizons with Footprint Memory for CPUs.</a> <br>
-               <i>DAC</i>, 2024.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Qingxiu Liu, Qun Huang, Xiang Chen, <u>Sa Wang</u>, Wenhao Wang, Shujie Han, Patrick P.C. Lee</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/10597803">PP-Stream: Toward High-Performance Privacy-Preserving Neural Network Inference via Distributed Stream Processing.</a> <br>
-               <i>ICDE</i>, 2024.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Guodong Liu, Youshan Miao, Zhiqi Lin, Xiaoxiang Shi, Saeed Maleki, Fan Yang, Yungang Bao, <u>Sa Wang</u></b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3627703.3629554">Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation.</a><br>
-               <i>EuroSys</i>, 2024.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Cunchen Hu, Chenxi Wang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao (ICT, CAS); Jieru Zhao (Shanghai Jiao Tong University); Sanidhya Kashyap (EPFL); Xiaoyang Deng, Pengfei Zuo, Rongfeng He, Xushen Chen, Liangliang Xu, Qin Zhang, Hao Feng, Yizhou Shan (Huawei Cloud)</b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3593856.3595897">Skadi: Building a Distributed Runtime for Data Systems in Disaggregated Data Centers.</a> <br>
-               <i>HotOS</i>, 2023.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yinan Xu, Zihao Yu, Dan Tang, Guokai Chen, Lu Chen, Lingrui Gou, Yue Jin, Qianruo Li, Xin Li, Zuojun Li, Jiawei Lin, Tong Liu, Zhigang Liu, Jiazhan Tan, Huaqiang Wang, Huizhe Wang, Kaifan Wang, Chuanqi Zhang, Fawang Zhang, Linjuan Zhang, Zifei Zhang, Yangyang Zhao, Yaoyang Zhou, Yike Zhou, Jiangrui Zou, Ye Cai, Dandan Huan, Zusong Li, Jiye Zhao, Zihao Chen, Wei He, Qiyuan Quan, Xingwu Liu,
-<u>Sa Wang</u>, Kan Shi, Ninghui Sun and Yungang Bao</b>.<br>
-                <a href="https://ieeexplore.ieee.org/abstract/document/9923860">Towards Developing High Performance RISC-V Processors Using Agile Methodology.</a><br>
-              <i>MICRO</i>, 2022. <br>
-                <b>Selected in IEEE Micro's Top Picks special issue of "most significant papers in computer architecture based on novelty and long-term impact" for 2022</b><br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Guodong Liu, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/9563035">SEER: A Time Prediction Model for CNNs from GPU Kernel’s View.</a> <br>
-               <i>PACT</i>, 2021.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Siyuan Sheng, Qun Huang, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <a href="https://dl.acm.org/doi/abs/10.14778/3467861.3467868">PR-Sketch: Monitoring Per-key Aggregation of Streaming Data with Nearly Full Accuracy.</a> <br>
-               <i>VLDB</i>, 2021.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yaoyang Zhou, Zihao Yu, Chuanqi Zhang, Yinan Xu, Huizhe Wang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao</b>.<br>
-                <a href="https://dl.acm.org/doi/10.1145/3447818.3460367">Omegaflow: A High-Performance Dependency-based Architecture.</a><br>
-               <i>ICS</i>, 2021.<br></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yuan Xu, Tianwei Zhang, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/9460507">Towards Practical Cloud Offloading for Low-cost Ground Vehicle Workloads.</a><br>
-               <i>IPDPS</i>, 2021.<br></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Xin Jin, Yaoyang Zhou, Bowen Huang, Zihao Yu, Xusheng Zhan, Huizhe Wang, <u>Sa Wang</u>, Ningmei Yu, Ninghui Sun, Yungang Bao</b>.<br>
-               <a href="https://dl.acm.org/doi/abs/10.1145/3330345.3330364">QoSMT: Supporting Precise Performance Control for Simultaneous multithreading Architecture.</a><br>
-            <i>ICS</i>, 2019.<br></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Jing Guo, Zihao Chang, <u>Sa Wang</u>, Haiyang Ding, Yihui Feng, Liang Mao, Yungang Bao</b>.<br>
-               <a href="https://dl.acm.org/doi/10.1145/3326285.3329074">Who Limits the Resource Efficiency of My Datacenter: An Analysis of Alibaba Datacenter Traces.</a><br>
-                <i>IWQoS</i>, 2019.<br></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Yiwen Shao, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                <a href="https://dl.acm.org/doi/abs/10.1145/3265723.3265726">CryptZip: Squeezing out the Redundancy in Homomorphically Encrypted Backup Data.</a><br>
-                <i>APSys</i>, 2018.<br></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Feng Zhu, Jie Liu, <u>Sa Wang</u> et al</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/7816465">Hug the Elephant: Migrating a Legacy Data Analytics Application to Hadoop Ecosystem.</a><br>
-                <i>ICSME</i>, 2016.<br></span>
-                <span style="font-size:16px;font-family:helvetica"><b><li><u>Sa Wang</u>, Wenbo Zhang, Tao Wang, Chunyang Ye, Tao Huang</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/7273646">VMon: Monitoring and Quantifying Virtual Machine Interference via Hardware Performance Counter.</a><br>
-                <i>COMPSAC</i>, 2015. Best Paper Award<br></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Wenbo Zhang, <u>Sa Wang</u>, Wei Wang, Hua Zhong</b>.<br>
-                <a href="https://ieeexplore.ieee.org/document/6032323">Bench4Q: A QoS-Oriented E-Commerce Benchmark.</a><br>
-                <i>COMPSAC</i>, 2011.<br></span>
-            </ol></div>
-            <div class="publication-group"><h3 class="group-title">Journal articles</h3>
-            <ol>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Cunchen Hu, Heyang Huang, Liangliang Xu, Xusheng Chen, Jiang Xu, Shuang Chen, Hao Feng, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan</b>.<br>
-                  <a href="https://dl.acm.org/doi/full/10.1145/3732941">ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads.</a><br>
-                <i>TACO, 2025.</i></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>黄紫微, 姚益祁，包云岗，<u>王 卅</u></b>.<br>
-                  <a href="https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440970">KFCMetric:一种基于内核函数调用频率的云应用运行时性能监测指标.</a> <br>
-                <i>计算机研究与发展, 2025.</i></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>刘国栋, 朱家祺，高梓源，包云岗，<u>王 卅</u></b>.<br>
-                  <a href="https://crad.ict.ac.cn/cn/article/id/491caf27-6e98-4431-96ec-5ec22c6717f6">AdaptDNN：一个自适应可伸缩的大模型分布式训练系统.</a> <br>
-                <i>计算机研究与发展, 2025.</i></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>张传奇, <u>王 卅</u>, 孙凝晖，包云岗</b>.<br>
-                  <a href="https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440061">GroupUCP：按需动态调节的细粒度缓存划分策略.</a> <br>
-                <i>计算机研究与发展, 2025.</i></span>
-              <span style="font-size:16px;font-family:helvetica"><li><b>Yuan Xu, Yungang Bao, <u>Sa Wang</u>, Tianwei Zhang</b>.<br>
-                  <a href="https://www.computer.org/csdl/journal/tq/5555/01/10378954/1Tmf2w9piVy">Function Interaction Risks in Robot Apps: Analysis and Policy-based Solution.</a><br>
-                <i>IEEE Transactions on Dependable and Secure Computing, 2024.</i></span>  
-              <span style="font-size:16px;font-family:helvetica"><li><b>Zhicheng Yao, Jinbin Zhu, <u>Sa Wang</u>, Yungang Bao</b>.<br>
-                  <a href="https://academic.oup.com/comjnl/article-abstract/67/6/2009/7484595?redirectedFrom=PDF">Panoptic Segmentation with Convex Object Representation.</a> <br>
-                <i>The Computer Journal, 2024.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>姚治成,<u>王 卅</u>,包云岗</b>.<br>
-                  <a href="http://cjc.ict.ac.cn/qwjs/view.asp?id=5817">K-Query:基于关键点查询的全景分割方法.</a> <br>
-                <i>计算机学报, 2023.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Yi-Nan Xu, Zi-Hao Yu, Kai-Fan Wang, Hua-Qiang Wang, Jia-Wei Lin, Yue Jin, Lin-Juan Zhang, Zi-Fei Zhang, Dan Tang, <u>Sa Wang</u>, Kan Shi, Ning-Hui Sun, Yun-Gang Bao</b>.<br>
-                  <a href="https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-023-3285-8">Functional verification for agile processor development: A case for workflow integration.</a> <br>
-                <i>JCST, 2023.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>周耀阳, 韩博阳, 蔺嘉炜, 王凯帆, 张林隽, 余子濠, 唐丹, <u>王卅</u>, 孙凝晖, 包云岗</b>.<br>
-                  <a href="https://crad.ict.ac.cn/cn/article/doi/10.7544/issn1000-1239.202330061">HyWarm:针对处理器RTL仿真的自适应混合预热方法.</a> <br>
-                <i>计算机研究与发展, 2023.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Chuanqi Zhang, <u>Sa Wang</u>, Zihao Yu, Huizhe Wang, Yinan Xu, Luoshan Cai, Dan Tang, Ninghui Sun, Yungang Bao</b>.<br>
-                  <a href="https://spj.science.org/doi/10.34133/2022/9795476">A Labeled Architecture for Low-Entropy Clouds: Theory, Practice, and Lessons.</a> <br>
-                <i>Intelligent Computing, 2022.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Tianze Wu, Baofu Wu, <u>Sa Wang</u>, Liangkai Liu, Weisong Shi, Shaoshan Liu, Yungang Bao</b>.<br>
-                  <a href="https://ieeexplore.ieee.org/document/9488177">Oops! It's Too Late. Your Autonomous Driving System Needs a Faster Middleware.</a> <br>
-                <i>the IEEE Robotics and Automation Letters (RA-L), 2021.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Tianni Xu, Haifeng Sun, Di Zhang, Xiaoming Zhou, Xiufeng Sui, <u>Sa Wang</u>, Qun Huang,  Yungang Bao</b>.<br>
-                  <a href="https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-020-0434-1">NfvInsight: A Framework for Automatically Deploying and Benchmarking VNF Chains.</a><br>
-                <i>JCST, 2020.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b><u>Sa Wang</u>, Yan-Hai Zhu, Shan-Pei Chen, Tian-Ze Wu, Wen-Jie Li, Xu-Sheng Zhan, Hai-Yang Ding, Wei-Song Shi, Yun-Gang Bao</b>.<br>
-                <a href="https://jcst.ict.ac.cn/EN/10.1007/s11390-020-9732-x">A Case for Adaptive Resource Management in Alibaba Datacenter Using Neural Networks.</a><br>
-                <i>JCST, 2020.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b><u>Sa Wang</u>, Yiwen Shao, Yungang Bao</b>.<br>
-                <a href="https://link.springer.com/article/10.1007/s11704-019-8394-8">Practices of backuping homomorphically encrypted databases.</a><br>
-                <i>FCS, 2019.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>余子濠,刘志刚,李一苇,黄博文,<u>王卅</u>,孙凝晖,包云岗</b>.<br>
-                <a href="https://crad.ict.ac.cn/cn/article/doi/10.7544/issn1000-1239.2019.20180771">芯片敏捷开发实践：标签化RISC-V.</a><br>
-                <i>计算机研究与发展, 2019.</i></span>
-                <span style="font-size:16px;font-family:helvetica"><li><b>Yungang Bao, <u>Sa Wang</u></b>.<br>
-                <a href="https://link.springer.com/article/10.1007/s11390-017-1716-0">Labeled von Neumann Architecture for Software-Defined Cloud.</a><br>
-                <i>JCST, 2017</i></span>
-            </ol></div>
-            </div>
-        </section>
+<nav class="year-nav" aria-label="Publication years"><a href="#year-2027">2027</a><a href="#year-2026">2026</a><a href="#year-2025">2025</a><a href="#year-2024">2024</a><a href="#year-2023">2023</a><a href="#year-2022">2022</a><a href="#year-2021">2021</a><a href="#year-2020">2020</a><a href="#year-2019">2019</a><a href="#year-earlier">Earlier</a></nav><section class="year-group" aria-labelledby="year-2027"><h3 class="year-heading" id="year-2027">2027</h3><ol><li class="publication" data-year="2027">
+<h4 class="publication-title">Towards Leveraging the Software Ecosystem to Facilitate Hardware Verification.</h4>
+<p class="authors">Jincheng Liu, Zhicheng Yao, Yunlong Xie, Junyue Wang, Xiao Chen, Fangyuan Song, Zechen Yang, Kan Shi, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">ASP-DAC <span class="publication-year">2027</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2026"><h3 class="year-heading" id="year-2026">2026</h3><ol><li class="publication" data-year="2026">
+<h4 class="publication-title">SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference.</h4>
+<p class="authors">Xiao Li, Xiao Shi, Cheng Zhang, <u>Sa Wang</u>, Zhining Zhang, Xiaofang Zhao.</p>
+<p class="publication-meta"><span class="venue">EMNLP <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title">LiveResize: Runtime Dynamic GPU Reallocation for LLM Post-Training.</h4>
+<p class="authors">Hanlin Du, Zhiyuan Yan, Yungang Bao, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">APSys <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title">HOLA: A Hostless Co-Simulation Architecture for Hardware-Accelerated CPU Verification.</h4>
+<p class="authors">Yinan Xu, Dan Tang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">MICRO <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/abstract/document/11617851">Democratizing and Accelerating Hardware Verification with Software-Native Optimization.</a></h4>
+<p class="authors">Yunlong Xie, Zhicheng Yao, Fangyuan Song, Jincheng Liu, Junyue Wang, Haojin Tang, Lu Chen, Yinan Xu, Ziqing Zhang, Ziyuan Gao, Duan Yu, Hongtao Zhou, Jiayi Rao, Junyu Yue, Xiaolong Li, Yunqi Lu, Zechen Yang, Hang Zhu, Shan Liu, Xu An, Qi Ge, Jiuyue Ma, Jianyi Meng, Kan Shi, Dan Tang, Tianyi Liu, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">ISCA <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title"><a href="https://arxiv.org/html/2512.13686v3">Lyra: A Hardware-Accelerated RISC-V Verification Framework with Generative Model-Based Processor Fuzzing.</a></h4>
+<p class="authors">Juncheng Huo, Yunfan Gao, Xinxin Liu, <u>Sa Wang</u>, Yungang Bao, Xitong Gao, Kan Shi.</p>
+<p class="publication-meta"><span class="venue">DAC <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3767295.3803575">RaidenSwap: A Multi-Swap Remote System for Multi-core Applications.</a></h4>
+<p class="authors">Kefan Liu, Ke Liu, Xu Zhang, Hui Yuan, Xiaolong Zheng, Ning Liu, <u>Sa Wang</u>, Guanghui Zhang, Yungang Bao, Mingyu Chen, Chenxi Wang.</p>
+<p class="publication-meta"><span class="venue">EuroSys <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/11408626">TraceRTL: Agile Performance Evaluation for Microarchitecture Exploration.</a></h4>
+<p class="authors">Zifei Zhang, Yinan Xu, <u>Sa Wang</u>, Dan Tang, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">HPCA <span class="publication-year">2026</span></span></p>
+</li>
+<li class="publication" data-year="2026">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/11408489">TurboFuzz: FPGA Accelerated Hardware Fuzzing for Processor Agile Verification.</a></h4>
+<p class="authors">Yang Zhong, Haoran Wu, Xueqi Li, <u>Sa Wang</u>, David Boland, Yungang Bao, Kan Shi.</p>
+<p class="publication-meta"><span class="venue">HPCA <span class="publication-year">2026</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2025"><h3 class="year-heading" id="year-2025">2025</h3><ol><li class="publication" data-year="2025">
+<h4 class="publication-title"><a href="https://www.usenix.org/conference/atc25/presentation/chang">Poby: SmartNIC-accelerated Image Provisioning for Coldstart in Clouds.</a></h4>
+<p class="authors">Zihao Chang, Jiaqi Zhu, Haifeng Sun, Yunlong Xie, Kan Shi, Ninghui Sun, Yungang Bao, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">USENIX ATC <span class="publication-year">2025</span></span></p>
+</li>
+<li class="publication" data-year="2025">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/full/10.1145/3732941">ShuffleInfer: Disaggregate LLM Inference for Mixed Downstream Workloads.</a></h4>
+<p class="authors">Cunchen Hu, Heyang Huang, Liangliang Xu, Xusheng Chen, Jiang Xu, Shuang Chen, Hao Feng, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan.</p>
+<p class="publication-meta"><span class="venue">TACO <span class="publication-year">2025</span></span></p>
+</li>
+<li class="publication" data-year="2025">
+<h4 class="publication-title"><a href="https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440970">KFCMetric：一种基于内核函数调用频率的云应用运行时性能监测指标。</a></h4>
+<p class="authors">黄紫微，姚益祁，包云岗，<u>王卅</u>。</p>
+<p class="publication-meta"><span class="venue">计算机研究与发展 <span class="publication-year">2025</span></span></p>
+</li>
+<li class="publication" data-year="2025">
+<h4 class="publication-title"><a href="https://crad.ict.ac.cn/cn/article/id/491caf27-6e98-4431-96ec-5ec22c6717f6">AdaptDNN：一个自适应可伸缩的大模型分布式训练系统。</a></h4>
+<p class="authors">刘国栋，朱家祺，高梓源，包云岗，<u>王卅</u>。</p>
+<p class="publication-meta"><span class="venue">计算机研究与发展 <span class="publication-year">2025</span></span></p>
+</li>
+<li class="publication" data-year="2025">
+<h4 class="publication-title"><a href="https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440061">GroupUCP：按需动态调节的细粒度缓存划分策略。</a></h4>
+<p class="authors">张传奇，<u>王卅</u>，孙凝晖，包云岗。</p>
+<p class="publication-meta"><span class="venue">计算机研究与发展 <span class="publication-year">2025</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2024"><h3 class="year-heading" id="year-2024">2024</h3><ol><li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3698038.3698508">INS: Identifying and Mitigating Performance Interference in Clouds via Interference-Sensitive Paths.</a></h4>
+<p class="authors">Ziwei Huang, Mengyao Xie, Shibo Tang, Zihao Chang, Zhicheng Yao, Yungang Bao, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">SoCC <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3678015.3680476">Chaos: Function Granularity Runtime Address Layout Space Randomization for Kernel Module.</a></h4>
+<p class="authors">Zihao Chang, Jihan Lin, Haifeng Sun, Runkuan Li, Ying Wang, Bin Hu, Xiaofang Zhao, Dejun Jiang, Ninghui Sun, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">APSys <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://arxiv.org/abs/2406.17565">MemServe: Context Caching for Disaggregated LLM Serving with Elastic Memory Pool.</a></h4>
+<p class="authors">Cunchen Hu, Heyang Huang, Junhao Hu, Jiang Xu, Xusheng Chen, Tao Xie, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan.</p>
+<p class="publication-meta"><span class="venue">arXiv:2406.17565 <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://arxiv.org/abs/2401.11181">Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads.</a></h4>
+<p class="authors">Cunchen Hu, Heyang Huang, Liangliang Xu, Xusheng Chen, Jiang Xu, Shuang Chen, Hao Feng, Chenxi Wang, <u>Sa Wang</u>, Yungang Bao, Ninghui Sun, Yizhou Shan.</p>
+<p class="publication-meta"><span class="venue">arXiv:2401.11181 <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3649329.3655911">PathFuzz: Broadening Fuzzing Horizons with Footprint Memory for CPUs.</a></h4>
+<p class="authors">Yinan Xu, <u>Sa Wang</u>, Dan Tang, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">DAC <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/10597803">PP-Stream: Toward High-Performance Privacy-Preserving Neural Network Inference via Distributed Stream Processing.</a></h4>
+<p class="authors">Qingxiu Liu, Qun Huang, Xiang Chen, <u>Sa Wang</u>, Wenhao Wang, Shujie Han, Patrick P.C. Lee.</p>
+<p class="publication-meta"><span class="venue">ICDE <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3627703.3629554">Aceso: Efficient Parallel DNN Training through Iterative Bottleneck Alleviation.</a></h4>
+<p class="authors">Guodong Liu, Youshan Miao, Zhiqi Lin, Xiaoxiang Shi, Saeed Maleki, Fan Yang, Yungang Bao, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">EuroSys <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://www.computer.org/csdl/journal/tq/5555/01/10378954/1Tmf2w9piVy">Function Interaction Risks in Robot Apps: Analysis and Policy-based Solution.</a></h4>
+<p class="authors">Yuan Xu, Yungang Bao, <u>Sa Wang</u>, Tianwei Zhang.</p>
+<p class="publication-meta"><span class="venue">IEEE Transactions on Dependable and Secure Computing <span class="publication-year">2024</span></span></p>
+</li>
+<li class="publication" data-year="2024">
+<h4 class="publication-title"><a href="https://academic.oup.com/comjnl/article-abstract/67/6/2009/7484595?redirectedFrom=PDF">Panoptic Segmentation with Convex Object Representation.</a></h4>
+<p class="authors">Zhicheng Yao, Jinbin Zhu, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">The Computer Journal <span class="publication-year">2024</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2023"><h3 class="year-heading" id="year-2023">2023</h3><ol><li class="publication" data-year="2023">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3593856.3595897">Skadi: Building a Distributed Runtime for Data Systems in Disaggregated Data Centers.</a></h4>
+<p class="authors">Cunchen Hu, Chenxi Wang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao (ICT, CAS); Jieru Zhao (Shanghai Jiao Tong University); Sanidhya Kashyap (EPFL); Xiaoyang Deng, Pengfei Zuo, Rongfeng He, Xushen Chen, Liangliang Xu, Qin Zhang, Hao Feng, Yizhou Shan (Huawei Cloud).</p>
+<p class="publication-meta"><span class="venue">HotOS <span class="publication-year">2023</span></span></p>
+</li>
+<li class="publication" data-year="2023">
+<h4 class="publication-title"><a href="http://cjc.ict.ac.cn/qwjs/view.asp?id=5817">K-Query：基于关键点查询的全景分割方法。</a></h4>
+<p class="authors">姚治成，<u>王卅</u>，包云岗。</p>
+<p class="publication-meta"><span class="venue">计算机学报 <span class="publication-year">2023</span></span></p>
+</li>
+<li class="publication" data-year="2023">
+<h4 class="publication-title"><a href="https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-023-3285-8">Functional verification for agile processor development: A case for workflow integration.</a></h4>
+<p class="authors">Yi-Nan Xu, Zi-Hao Yu, Kai-Fan Wang, Hua-Qiang Wang, Jia-Wei Lin, Yue Jin, Lin-Juan Zhang, Zi-Fei Zhang, Dan Tang, <u>Sa Wang</u>, Kan Shi, Ning-Hui Sun, Yun-Gang Bao.</p>
+<p class="publication-meta"><span class="venue">JCST <span class="publication-year">2023</span></span></p>
+</li>
+<li class="publication" data-year="2023">
+<h4 class="publication-title"><a href="https://crad.ict.ac.cn/cn/article/doi/10.7544/issn1000-1239.202330061">HyWarm：针对处理器RTL仿真的自适应混合预热方法。</a></h4>
+<p class="authors">周耀阳，韩博阳，蔺嘉炜，王凯帆，张林隽，余子濠，唐丹，<u>王卅</u>，孙凝晖，包云岗。</p>
+<p class="publication-meta"><span class="venue">计算机研究与发展 <span class="publication-year">2023</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2022"><h3 class="year-heading" id="year-2022">2022</h3><ol><li class="publication" data-year="2022">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/abstract/document/9923860">Towards Developing High Performance RISC-V Processors Using Agile Methodology.</a></h4>
+<p class="authors">Yinan Xu, Zihao Yu, Dan Tang, Guokai Chen, Lu Chen, Lingrui Gou, Yue Jin, Qianruo Li, Xin Li, Zuojun Li, Jiawei Lin, Tong Liu, Zhigang Liu, Jiazhan Tan, Huaqiang Wang, Huizhe Wang, Kaifan Wang, Chuanqi Zhang, Fawang Zhang, Linjuan Zhang, Zifei Zhang, Yangyang Zhao, Yaoyang Zhou, Yike Zhou, Jiangrui Zou, Ye Cai, Dandan Huan, Zusong Li, Jiye Zhao, Zihao Chen, Wei He, Qiyuan Quan, Xingwu Liu, <u>Sa Wang</u>, Kan Shi, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">MICRO <span class="publication-year">2022</span></span><span class="award-badge">IEEE Micro Top Picks</span></p><p class="paper-note">Selected in IEEE Micro's Top Picks special issue of "most significant papers in computer architecture based on novelty and long-term impact" for 2022</p>
+</li>
+<li class="publication" data-year="2022">
+<h4 class="publication-title"><a href="https://spj.science.org/doi/10.34133/2022/9795476">A Labeled Architecture for Low-Entropy Clouds: Theory, Practice, and Lessons.</a></h4>
+<p class="authors">Chuanqi Zhang, <u>Sa Wang</u>, Zihao Yu, Huizhe Wang, Yinan Xu, Luoshan Cai, Dan Tang, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">Intelligent Computing <span class="publication-year">2022</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2021"><h3 class="year-heading" id="year-2021">2021</h3><ol><li class="publication" data-year="2021">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/9563035">SEER: A Time Prediction Model for CNNs from GPU Kernel’s View.</a></h4>
+<p class="authors">Guodong Liu, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">PACT <span class="publication-year">2021</span></span></p>
+</li>
+<li class="publication" data-year="2021">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/abs/10.14778/3467861.3467868">PR-Sketch: Monitoring Per-key Aggregation of Streaming Data with Nearly Full Accuracy.</a></h4>
+<p class="authors">Siyuan Sheng, Qun Huang, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">VLDB <span class="publication-year">2021</span></span></p>
+</li>
+<li class="publication" data-year="2021">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3447818.3460367">Omegaflow: A High-Performance Dependency-based Architecture.</a></h4>
+<p class="authors">Yaoyang Zhou, Zihao Yu, Chuanqi Zhang, Yinan Xu, Huizhe Wang, <u>Sa Wang</u>, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">ICS <span class="publication-year">2021</span></span></p>
+</li>
+<li class="publication" data-year="2021">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/9460507">Towards Practical Cloud Offloading for Low-cost Ground Vehicle Workloads.</a></h4>
+<p class="authors">Yuan Xu, Tianwei Zhang, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">IPDPS <span class="publication-year">2021</span></span></p>
+</li>
+<li class="publication" data-year="2021">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/9488177">Oops! It's Too Late. Your Autonomous Driving System Needs a Faster Middleware.</a></h4>
+<p class="authors">Tianze Wu, Baofu Wu, <u>Sa Wang</u>, Liangkai Liu, Weisong Shi, Shaoshan Liu, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">the IEEE Robotics and Automation Letters (RA-L) <span class="publication-year">2021</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2020"><h3 class="year-heading" id="year-2020">2020</h3><ol><li class="publication" data-year="2020">
+<h4 class="publication-title"><a href="https://jcst.ict.ac.cn/en/article/doi/10.1007/s11390-020-0434-1">NfvInsight: A Framework for Automatically Deploying and Benchmarking VNF Chains.</a></h4>
+<p class="authors">Tianni Xu, Haifeng Sun, Di Zhang, Xiaoming Zhou, Xiufeng Sui, <u>Sa Wang</u>, Qun Huang, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">JCST <span class="publication-year">2020</span></span></p>
+</li>
+<li class="publication" data-year="2020">
+<h4 class="publication-title"><a href="https://jcst.ict.ac.cn/EN/10.1007/s11390-020-9732-x">A Case for Adaptive Resource Management in Alibaba Datacenter Using Neural Networks.</a></h4>
+<p class="authors"><u>Sa Wang</u>, Yan-Hai Zhu, Shan-Pei Chen, Tian-Ze Wu, Wen-Jie Li, Xu-Sheng Zhan, Hai-Yang Ding, Wei-Song Shi, Yun-Gang Bao.</p>
+<p class="publication-meta"><span class="venue">JCST <span class="publication-year">2020</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-2019"><h3 class="year-heading" id="year-2019">2019</h3><ol><li class="publication" data-year="2019">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/abs/10.1145/3330345.3330364">QoSMT: Supporting Precise Performance Control for Simultaneous multithreading Architecture.</a></h4>
+<p class="authors">Xin Jin, Yaoyang Zhou, Bowen Huang, Zihao Yu, Xusheng Zhan, Huizhe Wang, <u>Sa Wang</u>, Ningmei Yu, Ninghui Sun, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">ICS <span class="publication-year">2019</span></span></p>
+</li>
+<li class="publication" data-year="2019">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/10.1145/3326285.3329074">Who Limits the Resource Efficiency of My Datacenter: An Analysis of Alibaba Datacenter Traces.</a></h4>
+<p class="authors">Jing Guo, Zihao Chang, <u>Sa Wang</u>, Haiyang Ding, Yihui Feng, Liang Mao, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">IWQoS <span class="publication-year">2019</span></span></p>
+</li>
+<li class="publication" data-year="2019">
+<h4 class="publication-title"><a href="https://link.springer.com/article/10.1007/s11704-019-8394-8">Practices of backuping homomorphically encrypted databases.</a></h4>
+<p class="authors"><u>Sa Wang</u>, Yiwen Shao, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">FCS <span class="publication-year">2019</span></span></p>
+</li>
+<li class="publication" data-year="2019">
+<h4 class="publication-title"><a href="https://crad.ict.ac.cn/cn/article/doi/10.7544/issn1000-1239.2019.20180771">芯片敏捷开发实践：标签化RISC-V。</a></h4>
+<p class="authors">余子濠，刘志刚，李一苇，黄博文，<u>王卅</u>，孙凝晖，包云岗。</p>
+<p class="publication-meta"><span class="venue">计算机研究与发展 <span class="publication-year">2019</span></span></p>
+</li></ol></section>
+<section class="year-group" aria-labelledby="year-earlier"><h3 class="year-heading" id="year-earlier">Earlier</h3><ol><li class="publication" data-year="2018">
+<h4 class="publication-title"><a href="https://dl.acm.org/doi/abs/10.1145/3265723.3265726">CryptZip: Squeezing out the Redundancy in Homomorphically Encrypted Backup Data.</a></h4>
+<p class="authors">Yiwen Shao, <u>Sa Wang</u>, Yungang Bao.</p>
+<p class="publication-meta"><span class="venue">APSys <span class="publication-year">2018</span></span></p>
+</li>
+<li class="publication" data-year="2017">
+<h4 class="publication-title"><a href="https://link.springer.com/article/10.1007/s11390-017-1716-0">Labeled von Neumann Architecture for Software-Defined Cloud.</a></h4>
+<p class="authors">Yungang Bao, <u>Sa Wang</u>.</p>
+<p class="publication-meta"><span class="venue">JCST <span class="publication-year">2017</span></span></p>
+</li>
+<li class="publication" data-year="2016">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/7816465">Hug the Elephant: Migrating a Legacy Data Analytics Application to Hadoop Ecosystem.</a></h4>
+<p class="authors">Feng Zhu, Jie Liu, <u>Sa Wang</u>, et al.</p>
+<p class="publication-meta"><span class="venue">ICSME <span class="publication-year">2016</span></span></p>
+</li>
+<li class="publication" data-year="2015">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/7273646">VMon: Monitoring and Quantifying Virtual Machine Interference via Hardware Performance Counter.</a></h4>
+<p class="authors"><u>Sa Wang</u>, Wenbo Zhang, Tao Wang, Chunyang Ye, Tao Huang.</p>
+<p class="publication-meta"><span class="venue">COMPSAC <span class="publication-year">2015</span></span><span class="award-badge">Best Paper Award</span></p>
+</li>
+<li class="publication" data-year="2011">
+<h4 class="publication-title"><a href="https://ieeexplore.ieee.org/document/6032323">Bench4Q: A QoS-Oriented E-Commerce Benchmark.</a></h4>
+<p class="authors">Wenbo Zhang, <u>Sa Wang</u>, Wei Wang, Hua Zhong.</p>
+<p class="publication-meta"><span class="venue">COMPSAC <span class="publication-year">2011</span></span></p>
+</li></ol></section>
+</div></section>
         <section class="content-section" id="awards">
             <h2 class="section-label">Awards</h2>
             <div class="section-body">
@@ -211,43 +290,6 @@
 
     </main>
     <footer class="page-footer"><div class="container footer-inner"><span>© 2026 Sa Wang · Beijing, China</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
-    <script>
-      (() => {
-        const publications = document.querySelector('#publications .section-body');
-        if (!publications) return;
 
-        const papers = [...publications.querySelectorAll('li')].map((paper, index) => {
-          const years = paper.textContent.match(/\b(?:19|20)\d{2}\b/g) || [];
-          const explicitYear = Number(paper.dataset.year) || 0;
-          const year = explicitYear || (years.length ? Math.max(...years.map(Number)) : 0);
-          return {
-            paper,
-            index,
-            year,
-            group: year < 2019 ? 'earlier' : String(year)
-          };
-        });
-
-        papers.sort((a, b) => b.year - a.year || a.index - b.index);
-        const fragment = document.createDocumentFragment();
-
-        [...new Set(papers.map(({ group }) => group))].forEach((groupName) => {
-          const group = document.createElement('div');
-          group.className = 'year-group';
-
-          const heading = document.createElement('h3');
-          heading.className = 'year-heading';
-          heading.textContent = groupName === 'earlier' ? 'Earlier' : groupName;
-
-          const list = document.createElement('ol');
-          papers.filter((paper) => paper.group === groupName).forEach(({ paper }) => list.append(paper));
-
-          group.append(heading, list);
-          fragment.append(group);
-        });
-
-        publications.replaceChildren(fragment);
-      })();
-    </script>
   </body>
 </html>

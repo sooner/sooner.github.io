@@ -1,3 +1,12 @@
+/* Source Sans 3, SIL Open Font License: fonts/OFL.txt */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/source-sans-3-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 :root {
   --navy: #17365d;
   --navy-dark: #102944;
@@ -74,3 +83,50 @@ ol i { color: var(--venue); font-style: italic; font-weight: 600; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Refined academic reading layout */
+.hero-grid { padding-top: 44px; padding-bottom: 44px; grid-template-columns: minmax(0,1fr) 200px; }
+h1 { font-size: clamp(42px,5vw,56px); }
+.hero-lead { margin-top: 20px; }
+.position { display: block; color: var(--text); font-size: 19px; font-weight: 600; }
+.affiliation { display: block; margin-top: 7px; font-size: 17px; line-height: 1.55; }
+.hero-actions { align-items: center; margin-top: 21px; gap: 20px; }
+.hero-actions .button { min-height: 40px; padding: 0; background: transparent; border: 0; color: var(--navy); font-size: 15px; font-weight: 500; text-decoration: underline; }
+.hero-actions .button:hover { background: transparent; color: #2c5f96; }
+#publications { display: block; }
+#publications > .section-label { margin-bottom: 22px; font-size: 26px; }
+.year-nav { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-bottom: 23px; margin-bottom: 30px; border-bottom: 1px solid var(--line); }
+.year-nav a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 8px; font-size: 15px; text-decoration: none; border-radius: 3px; }
+.year-nav a:hover, .year-nav a:focus-visible { background: var(--soft); }
+.year-group { display: grid; grid-template-columns: 82px minmax(0,1fr); gap: 26px; }
+.year-group + .year-group { margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--line); }
+.year-heading { display: block; margin: 4px 0 0; font-size: 21px; scroll-margin-top: 86px; line-height: 1.3; }
+.year-heading::after { display: none; }
+#publications .publication { padding: 0; margin: 0 0 28px; border: 0; font-family: var(--sans); font-size: 15.5px; line-height: 1.68; }
+#publications .publication:last-child { margin-bottom: 0; }
+#publications .publication::before { display: none; }
+.publication-title { margin: 0 0 6px; font-size: 18px; font-weight: 650; line-height: 1.48; color: var(--navy-dark); }
+#publications .publication-title a { font: inherit; color: inherit; text-decoration: none; }
+#publications .publication-title a:hover { color: #2c5f96; text-decoration: underline; }
+.authors { margin: 0 0 6px; color: #59636c; overflow-wrap: anywhere; }
+.publication-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0; font-size: 15px; }
+.venue { display: inline-block; max-width: 100%; padding: 3px 9px; border: 1px solid #e7cdd1; border-radius: 4px; background: #faf0f2; color: var(--venue); font-size: 16px; font-style: normal; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
+.publication-year, .status { color: var(--muted); font-weight: 400; }
+.venue .publication-year { color: inherit; font-weight: inherit; white-space: nowrap; }
+.status { font-size: 13px; }
+.paper-note { margin: 7px 0 0; font-size: 14px; color: var(--navy); font-weight: 600; }
+.award-badge { display: inline-block; max-width: 100%; padding: 3px 9px; border: 1px solid #dfcf9f; border-radius: 4px; background: #faf5e6; color: #755717; font-size: 14px; line-height: 1.7; font-weight: 700; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+@media (max-width: 720px) {
+  .nav-inner { flex-wrap: wrap; gap: 4px 16px; padding-top: 10px; padding-bottom: 8px; }
+  .brand { min-height: 32px; display: flex; align-items: center; }
+  .nav-links { flex-wrap: wrap; gap: 4px 16px; }
+  .nav-links a, .nav-links a:nth-child(2) { display: inline-flex; align-items: center; min-height: 36px; font-size: 12px; }
+  .hero-grid { grid-template-columns: 1fr; padding-top: 34px; padding-bottom: 34px; gap: 26px; }
+  .portrait-wrap { width: 180px; }
+  .year-group { grid-template-columns: 1fr; gap: 18px; }
+  .year-heading { scroll-margin-top: 125px; }
+  #publications { scroll-margin-top: 125px; }
+  .publication-title { font-size: 18px; }
+  .year-nav { gap: 4px 8px; }
+}
