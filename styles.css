@@ -110,10 +110,11 @@ h1 { font-size: clamp(42px,5vw,56px); }
 #publications .publication-title a:hover { color: #2c5f96; text-decoration: underline; }
 .authors { margin: 0 0 6px; color: #59636c; overflow-wrap: anywhere; }
 .publication-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0; font-size: 15px; }
-.venue { display: inline-block; max-width: 100%; padding: 3px 9px; border: 1px solid #e7cdd1; border-radius: 4px; background: #faf0f2; color: var(--venue); font-size: 16px; font-style: normal; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; }
-.publication-year, .status { color: var(--muted); font-weight: 400; }
+.venue { color: var(--venue); font-size: 16px; font-style: normal; font-weight: 700; line-height: 1.5; }
+.venue { display: inline-block; max-width: 100%; padding: 3px 9px; border: 1px solid #e7cdd1; border-radius: 4px; background: #faf0f2; overflow-wrap: anywhere; }
+.venue.forthcoming { color: var(--navy); background: #edf5ff; border-color: #bfd5ed; }
+.publication-year { color: var(--muted); font-weight: 400; }
 .venue .publication-year { color: inherit; font-weight: inherit; white-space: nowrap; }
-.status { font-size: 13px; }
 .paper-note { margin: 7px 0 0; font-size: 14px; color: var(--navy); font-weight: 600; }
 .award-badge { display: inline-block; max-width: 100%; padding: 3px 9px; border: 1px solid #dfcf9f; border-radius: 4px; background: #faf5e6; color: #755717; font-size: 14px; line-height: 1.7; font-weight: 700; overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
