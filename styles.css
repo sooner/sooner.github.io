@@ -93,6 +93,10 @@ h1 { font-size: clamp(42px,5vw,56px); }
 .hero-actions { align-items: center; margin-top: 21px; gap: 20px; }
 .hero-actions .button { min-height: 40px; padding: 0; background: transparent; border: 0; color: var(--navy); font-size: 15px; font-weight: 500; text-decoration: underline; }
 .hero-actions .button:hover { background: transparent; color: #2c5f96; }
+.admissions { margin-top: 26px; padding-left: 16px; border-left: 2px solid #bfd5ed; }
+.admissions h3 { margin: 0; color: var(--navy-dark); font-size: 18px; }
+.admissions p { margin: 6px 0 0; }
+.admissions p + p { color: #4b5762; }
 #publications { display: block; }
 #publications > .section-label { margin-bottom: 22px; font-size: 26px; }
 .year-nav { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-bottom: 23px; margin-bottom: 30px; border-bottom: 1px solid var(--line); }
